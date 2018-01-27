@@ -23,3 +23,5 @@
   ; pass current number to fucntion
   (display (decide-prime? m))) 
 ```
+
+
